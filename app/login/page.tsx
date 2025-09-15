@@ -78,12 +78,9 @@ export default function LoginPage() {
                     required
                   />
                 </div>
-                <div className="text-sm text-muted-foreground">
-                  Demo accounts: admin@example.com / admin123 or user@example.com / user123
-                </div>
               </CardContent>
               <CardFooter className="flex flex-col space-y-4">
-                <Button type="submit" className="w-full" disabled={isLoading}>
+                <Button type="submit" className="w-full mt-5" disabled={isLoading}>
                   {isLoading ? "Signing in..." : "Sign In"}
                 </Button>
                 <p className="text-sm text-center text-muted-foreground">

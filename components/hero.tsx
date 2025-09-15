@@ -14,10 +14,10 @@ export function Hero() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" asChild>
-              <Link href="/products">Shop Now</Link>
+              <Link href="#">Shop Now</Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/categories">Browse Categories</Link>
+              <Link href="#">Browse Categories</Link>
             </Button>
           </div>
         </div>

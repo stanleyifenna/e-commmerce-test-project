@@ -11,8 +11,8 @@ import { Suspense } from "react"
 
 export const metadata: Metadata = {
   title: "Orange Store - Premium E-commerce",
-  description: "Your one-stop shop for premium products",
-  generator: "v0.app",
+  description: "Technical Test",
+  generator: "Stanley",
 }
 
 export default function RootLayout({

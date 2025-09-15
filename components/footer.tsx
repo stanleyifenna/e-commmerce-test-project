@@ -4,7 +4,7 @@ export function Footer() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-orange-400">ShopHub</h3>
+            <h3 className="text-lg font-semibold mb-4 text-orange-400">Orange Store</h3>
             <p className="text-gray-300 text-sm">
               Your trusted online marketplace for quality products at great prices.
             </p>
@@ -19,7 +19,7 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="/products" className="hover:text-orange-400 transition-colors">
+                <a href="#" className="hover:text-orange-400 transition-colors">
                   Products
                 </a>
               </li>
@@ -90,7 +90,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-400">
-          <p>&copy; 2024 ShopHub. All rights reserved.</p>
+          <p>&copy; 2025 Orange Store. All rights reserved.</p>
         </div>
       </div>
     </footer>
