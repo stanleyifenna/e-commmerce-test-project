@@ -119,7 +119,7 @@ export function OrderManagement() {
                   </div>
                 </TableCell>
                 <TableCell>{order.items}</TableCell>
-                <TableCell>${order.total.toFixed(2)}</TableCell>
+                <TableCell>₦{order.total.toFixed(2)}</TableCell>
                 <TableCell>{new Date(order.date).toLocaleDateString()}</TableCell>
                 <TableCell>
                   <Badge variant={getStatusColor(order.status)}>

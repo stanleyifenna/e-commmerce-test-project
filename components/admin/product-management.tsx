@@ -143,7 +143,7 @@ export function ProductManagement() {
               <TableRow key={product.id}>
                 <TableCell className="font-medium">{product.name}</TableCell>
                 <TableCell>{product.category}</TableCell>
-                <TableCell>${product.price}</TableCell>
+                <TableCell>₦{product.price}</TableCell>
                 <TableCell>{product.stock}</TableCell>
                 <TableCell>
                   <Badge variant={product.stock > 0 ? "default" : "destructive"}>

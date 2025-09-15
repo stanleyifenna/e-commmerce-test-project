@@ -1,15 +1,15 @@
 "use client"
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { ShoppingCart, Package, Users, DollarSign } from "lucide-react"
+import { ShoppingCart, Package, Users, Banknote } from "lucide-react"
 
 export function AdminStats() {
   // Mock stats data
   const stats = [
     {
       title: "Total Revenue",
-      value: "$12,345",
-      icon: DollarSign,
+      value: "₦12,345",
+      icon: Banknote,
       change: "+12.5%",
     },
     {

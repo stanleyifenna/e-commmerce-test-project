@@ -124,7 +124,7 @@ export function ProductDialog({ open, onOpenChange, product, onSave }: ProductDi
 
             <div className="grid grid-cols-2 gap-4">
               <div className="grid gap-2">
-                <Label htmlFor="price">Price ($)</Label>
+                <Label htmlFor="price">Price (₦)</Label>
                 <Input
                   id="price"
                   type="number"

@@ -1,6 +1,7 @@
 import { Header } from "@/components/header"
 import { ProductGrid } from "@/components/product-grid"
 import { Hero } from "@/components/hero"
+import { Footer } from "@/components/footer"
 
 export default function HomePage() {
   return (
@@ -13,6 +14,7 @@ export default function HomePage() {
           <ProductGrid />
         </section>
       </main>
+      <Footer />
     </div>
   )
 }

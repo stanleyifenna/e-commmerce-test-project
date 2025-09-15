@@ -29,7 +29,7 @@ export function CartItem({ item }: CartItemProps) {
           <div className="flex-1 min-w-0">
             <h3 className="font-semibold text-lg">{item.product.name}</h3>
             <p className="text-sm text-muted-foreground">{item.product.category}</p>
-            <p className="text-lg font-bold text-primary">${item.product.price}</p>
+            <p className="text-lg font-bold text-primary">₦{item.product.price}</p>
           </div>
 
           <div className="flex items-center space-x-2">
@@ -43,7 +43,7 @@ export function CartItem({ item }: CartItemProps) {
           </div>
 
           <div className="text-right">
-            <p className="font-bold">${(item.product.price * item.quantity).toFixed(2)}</p>
+            <p className="font-bold">₦{(item.product.price * item.quantity).toFixed(2)}</p>
             <Button
               variant="ghost"
               size="sm"

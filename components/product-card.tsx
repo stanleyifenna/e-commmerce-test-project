@@ -88,7 +88,7 @@ export function ProductCard({ product }: ProductCardProps) {
           <h3 className="font-semibold text-lg leading-tight">{product.name}</h3>
           <p className="text-sm text-muted-foreground line-clamp-2">{product.description}</p>
           <div className="flex items-center justify-between">
-            <span className="text-2xl font-bold text-primary">${product.price}</span>
+            <span className="text-2xl font-bold text-primary">₦{product.price}</span>
             <span className="text-sm text-muted-foreground">{product.stock} in stock</span>
           </div>
         </div>
